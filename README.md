@@ -91,7 +91,7 @@ Follow these steps to configure your environment and run the AegisCode services 
 ### 1. Installation
 Clone the repository and install the dependencies from the root directory:
 ```bash
-git clone https://github.com/AnjanyKumarJaiswal/AegisCode.git
+git clone https://github.com/brighteyekid/AegisCode/
 cd AegisCode
 yarn install
 ```
